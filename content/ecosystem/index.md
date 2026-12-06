@@ -7,7 +7,7 @@ Every known project that implements or extends Blygger. Listing is not endorseme
 
 ## Clients
 
-- **[Blygger Studio](https://github.com/blygger/blygger-studio)** — [@blygger](https://github.com/blygger) · live: [blyg.abhishek1point0.com](https://blyg.abhishek1point0.com/), [blyg.andrecomeau.xyz](https://blyg.andrecomeau.xyz/), [blyg.aneeshsathe.com](https://blyg.aneeshsathe.com/) and 27 more
+- **[Blygger Studio](https://github.com/blygger/blygger-studio)** — [@blygger](https://github.com/blygger) · live: [blyg.abhishek1point0.com](https://blyg.abhishek1point0.com/), [blyg.andrecomeau.xyz](https://blyg.andrecomeau.xyz/), [blyg.aneeshsathe.com](https://blyg.aneeshsathe.com/) and 31 more
 - **[blygd](https://github.com/chrisbodhi/blygd)** — [@chrisbodhi](https://github.com/chrisbodhi)
 - **[blygger-reference-client](https://github.com/ananth1100/blygger-reference-client)** — [@ananth1100](https://github.com/ananth1100)
 - **[BlyggerPress](https://github.com/ksurya/blyggerpress)** — [@ksurya](https://github.com/ksurya)
@@ -43,6 +43,7 @@ Every known project that implements or extends Blygger. Listing is not endorseme
 - **[blygger-desktop](https://github.com/aneeshsathe/blygger-desktop)** — [@aneeshsathe](https://github.com/aneeshsathe)
 - **[blygger-desktop for Windows](https://github.com/patwater/burrow-blyg-windows-)** — [@patwater](https://github.com/patwater)
 - **[botference](https://github.com/angadhn/botference)** — [@angadhn](https://github.com/angadhn) · live: [botference.com/blyg](https://botference.com/blyg/)
+- **[dor-blyg](https://github.com/diffplug/dor-blyg)** — [@diffplug](https://github.com/diffplug) · in development
 - **[drafts-blyg](https://github.com/miguelito4/drafts-blyg)** — [@miguelito4](https://github.com/miguelito4)
 - **[hygercard](https://github.com/chrisbodhi/hygercard)** — [@chrisbodhi](https://github.com/chrisbodhi) · in development
 - **[Kinocomputing lab](https://github.com/msmsim/kinocomputing-lab)** — [@msmsim](https://github.com/msmsim) · live: [www.kinocomputing.com](https://www.kinocomputing.com/)
@@ -98,4 +99,4 @@ Optional features for the reference client. Each is reviewed code in the Studio 
 
 ---
 
-*Checked 2026-11-28.*
+*Checked 2026-12-06.*

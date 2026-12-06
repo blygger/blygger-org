@@ -274,6 +274,14 @@ summary = "Links a blyg to your X, Bluesky, Mastodon and GitHub accounts, proves
 submitted = "found by sync_ecosystem.py search; added session 92 (2026-11-27)"
 
 [[project]]
+repo = "diffplug/dor-blyg"
+name = "dor-blyg"
+category = "tool"
+in_development = true
+summary = "A Dor Tool for reading and writing a blyg from a phone or desktop through Blygger Studio's owner API, with drafts kept locally and a restricted Claude agent that marks the sentences it writes as generated."
+submitted = "found by sync_ecosystem.py search; added session 93 (2026-12-05)"
+
+[[project]]
 repo = "Haml3t/logseq-blyg"
 name = "logseq-blyg"
 category = "tool"
