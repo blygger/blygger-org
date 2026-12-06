@@ -567,4 +567,4 @@ Matthew McDowell-Sweet linked the RFC in passing in
 
 ---
 
-*Published from [blygger/blygger-spec@abc92a7](https://github.com/blygger/blygger-spec/commit/abc92a7).*
+*Published from [blygger/blygger-spec@4617b41](https://github.com/blygger/blygger-spec/commit/4617b41).*
