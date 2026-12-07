@@ -977,4 +977,4 @@ significance primitive), and content-addressed identity.
 
 ---
 
-*Published from [blygger/blygger-spec@4617b41](https://github.com/blygger/blygger-spec/commit/4617b41).*
+*Published from [blygger/blygger-spec@9f55190](https://github.com/blygger/blygger-spec/commit/9f55190).*
