@@ -97,6 +97,11 @@ Optional features for the reference client. Each is reviewed code in the Studio 
 - `symmetrybroken-hugo/0.170.0` · live: [www.symmetrybroken.com](https://www.symmetrybroken.com/)
 - `thirdmind-blyg/0.1` · live: [ammdi.hyperphor.com/blyg](https://ammdi.hyperphor.com/blyg/)
 
+<!-- Discovered on GitHub and NOT in ecosystem/projects.toml. Triage these,
+     then add or deliberately skip each one:
+       vgururao/vgr-blyg  (via name/desc/readme)
+-->
+
 ---
 
-*Checked 2026-12-07.*
+*Checked 2026-12-09.*
