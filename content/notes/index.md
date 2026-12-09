@@ -19,3 +19,5 @@ Notes are also published on the official blyg, [blyg.blygger.org](https://blyg.b
 | [TN-7 — Comments sections: a curated display of responses, every comment a real item](/notes/tn-7/) | 2026-11-05 | current |
 | [TN-8 — Where does my change belong? A contributor's map](/notes/tn-8/) | 2026-11-21 | current |
 | [TN-9 — Experimenting with Blygger and Common Fabric](/notes/tn-9/) | 2026-12-08 | current |
+| [TN-11 — Sealed content and permissions: covers on the wire, keys by lock, grants as files](/notes/tn-11/) | 2026-12-08 | current |
+| [TN-12 — Payments: one more ground for a grant, any rail at the door](/notes/tn-12/) | 2026-12-08 | current |
