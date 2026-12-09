@@ -343,4 +343,4 @@ Recorded because each will be re-proposed.
 
 ---
 
-*Published from [blygger/blygger-spec@56aff41](https://github.com/blygger/blygger-spec/commit/56aff41).*
+*Published from [blygger/blygger-spec@ac661b0](https://github.com/blygger/blygger-spec/commit/ac661b0).*

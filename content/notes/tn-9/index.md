@@ -6,6 +6,8 @@
 
 # TN-9 — Experimenting with Blygger and Common Fabric
 
+> This note takes responses on the official blyg: [blyg.blygger.org/t/3mq6w6fs5mrsmhc8petmyxys9m/](https://blyg.blygger.org/t/3mq6w6fs5mrsmhc8petmyxys9m/). To comment, respond to it from your own blyg. This page stays the canonical text.
+
 **Technical note · non-normative · 2026-12-08 (session 98).** Drafted by Opus 5.5 in
 session 68 (2026-11-12) at Venkat Rao's request (ROADMAP row 120), reviewed and edited by
 Fable 5.2 in session 97 (2026-12-08), and checked again against Common Fabric's repository
@@ -282,4 +284,4 @@ self-asserted provenance.
 
 ---
 
-*Published from [blygger/blygger-spec@56aff41](https://github.com/blygger/blygger-spec/commit/56aff41).*
+*Published from [blygger/blygger-spec@ac661b0](https://github.com/blygger/blygger-spec/commit/ac661b0).*
