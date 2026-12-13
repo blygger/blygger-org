@@ -36,12 +36,12 @@ Every known project that implements or extends Blygger. Listing is not endorseme
 
 ## Authoring tools
 
-- **[Blyg for iPhone](https://github.com/djinna/blyg-ios)** — [@djinna](https://github.com/djinna) · in development
 - **[Blyg for Obsidian](https://github.com/florianlohse/blyg-obsidian)** — [@florianlohse](https://github.com/florianlohse)
 - **[blyg-claims](https://github.com/miguelito4/blyg-claims)** — [@miguelito4](https://github.com/miguelito4) · in development
 - **[Blyggdrasil](https://github.com/Fishbiscuit/blyggdrasil)** — [@Fishbiscuit](https://github.com/Fishbiscuit)
 - **[blygger-desktop](https://github.com/aneeshsathe/blygger-desktop)** — [@aneeshsathe](https://github.com/aneeshsathe)
 - **[blygger-desktop for Windows](https://github.com/patwater/burrow-blyg-windows-)** — [@patwater](https://github.com/patwater)
+- **[Blyglet](https://github.com/djinna/blyg-ios)** — Jenna Dixon ([@djinna](https://github.com/djinna)) · [blyglet.com](https://blyglet.com)
 - **[botference](https://github.com/angadhn/botference)** — [@angadhn](https://github.com/angadhn) · live: [botference.com/blyg](https://botference.com/blyg/)
 - **[dor-blyg](https://github.com/diffplug/dor-blyg)** — [@diffplug](https://github.com/diffplug) · in development
 - **[drafts-blyg](https://github.com/miguelito4/drafts-blyg)** — [@miguelito4](https://github.com/miguelito4)
@@ -104,4 +104,4 @@ Optional features for the reference client. Each is reviewed code in the Studio 
 
 ---
 
-*Checked 2026-12-12.*
+*Checked 2026-12-13.*

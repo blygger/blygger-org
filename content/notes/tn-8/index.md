@@ -167,4 +167,4 @@ When an issue is accepted, it gets a row in the [public roadmap](https://blygger
 
 ---
 
-*Published from [blygger/blygger-spec@3f14f83](https://github.com/blygger/blygger-spec/commit/3f14f83).*
+*Published from [blygger/blygger-spec@781622f](https://github.com/blygger/blygger-spec/commit/781622f).*

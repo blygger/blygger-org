@@ -461,7 +461,11 @@ def render(projects: list[dict], cen: dict, discovered: list[dict], generated_at
             line = f"- **[{name}]({link})**" if link else f"- **{name}**"
             if p.get("repo"):
                 owner = p["repo"].split("/")[0]
-                line += f" — [@{owner}](https://github.com/{owner})"
+                who = f"{p['author']} ([@{owner}](https://github.com/{owner}))" if p.get("author") else f"[@{owner}](https://github.com/{owner})"
+                line += f" — {who}"
+                # A homepage beside the repository, when the project has one.
+                if p.get("url"):
+                    line += f" · [{host_of(p['url'])}]({p['url']})"
             origins = sorted({n["origin"] for n in project_nodes(p, cen)})
             if not origins and p.get("live"):
                 origins = [p["live"]]
