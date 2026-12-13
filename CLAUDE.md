@@ -204,4 +204,4 @@ project's **local config**; it adds to the base and never replaces it.
 - **Verification (W2):** build and look at the page; for the AI scripts see the key note above.
 - **Wrap-up extras (after W5):** update `../blygger-spec/ROADMAP.md` (W5b in `../blygger-spec/CLAUDE.md`)
 - **Deploy policy:** only if Venkat says so (published via the blygger-org pipeline).
-- **Carry-overs (S6):** none
+- **Carry-overs (S6):** **Python environment check (added 2026-12-10 by devops).** On 2026-12-05 Homebrew's `python3` moved from 3.14 to 3.15 and left its installed packages behind. Check whether anything here (scripts, launchd jobs, builds) would break on a Homebrew Python update; if so, give this project its own controlled environment. How: `Code/devops/warnings.md` → *Python: Homebrew updates break shared packages*. Delete this item when done.
