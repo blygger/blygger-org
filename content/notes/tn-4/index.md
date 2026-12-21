@@ -189,4 +189,4 @@ spec, would record.
 
 ---
 
-*Published from [blygger/blygger-spec@43fd752](https://github.com/blygger/blygger-spec/commit/43fd752).*
+*Published from [blygger/blygger-spec@eace4e4](https://github.com/blygger/blygger-spec/commit/eace4e4).*

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T21:34:18+00:00",
+ "checked": "2026-12-21T21:37:07+00:00",
  "census": {
   "blygpub/0.1.0": {
    "generator": "blygpub/0.1.0",
@@ -141,7 +141,7 @@
      "origin": "https://blyg.bricolage.io/",
      "title": "Kyle's blyg",
      "protocol": "0.4",
-     "updated": "2026-12-18T01:54:43Z",
+     "updated": "2026-12-21T17:02:50Z",
      "generator_seen": "blygger-studio/0.80.0"
     },
     {
@@ -176,28 +176,21 @@
      "origin": "https://blyg.jdbb.net/",
      "title": "[jdbb] studio blyg",
      "protocol": "0.4",
-     "updated": "2026-12-19T15:35:01Z",
+     "updated": "2026-12-21T18:03:04Z",
      "generator_seen": "blygger-studio/0.80.0"
     },
     {
      "origin": "https://blyg.pioneeringspirit.xyz/",
      "title": "Pioneering Spirit (Blyg)",
      "protocol": "0.4",
-     "updated": "2026-12-16T03:09:54Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.protocol-institute.org/",
-     "title": "Protocol Institute Blyg",
-     "protocol": "0.4",
-     "updated": "2026-11-27T23:02:57Z",
+     "updated": "2026-12-21T20:36:03Z",
      "generator_seen": "blygger-studio/0.80.0"
     },
     {
      "origin": "https://blyg.worldmachines.org/",
      "title": "worldmachines.org",
      "protocol": "0.4",
-     "updated": "2026-12-20T12:42:41Z",
+     "updated": "2026-12-21T15:53:42Z",
      "generator_seen": "blygger-studio/0.80.0"
     },
     {
@@ -211,7 +204,7 @@
      "origin": "https://caseyjr.org/blyg/",
      "title": "Mike Casey's Blyg",
      "protocol": "0.4",
-     "updated": "2026-12-19T15:34:51Z",
+     "updated": "2026-12-21T17:28:20Z",
      "generator_seen": "blygger-studio/0.80.0"
     },
     {
@@ -219,13 +212,6 @@
      "title": "Pothole Portolan",
      "protocol": "0.4",
      "updated": "2026-12-18T04:57:25Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://venkateshrao.com/blyg/",
-     "title": "Venkatesh Rao's Blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-21T05:10:39Z",
      "generator_seen": "blygger-studio/0.80.0"
     }
    ],
@@ -404,6 +390,13 @@
      "protocol": "0.4",
      "updated": "2026-12-18T23:01:21Z",
      "generator_seen": "blygger-studio/0.75.0"
+    },
+    {
+     "origin": "https://blyg.thoughtfolio.xyz/",
+     "title": "blyg",
+     "protocol": "0.4",
+     "updated": "2026-09-26T15:01:07Z",
+     "generator_seen": "blygger-studio/0.75.0"
     }
    ],
    "protocols": [
@@ -419,6 +412,28 @@
      "protocol": "0.4",
      "updated": "2026-11-17T06:58:11Z",
      "generator_seen": "blygger-studio/0.62.0"
+    }
+   ],
+   "protocols": [
+    "0.4"
+   ]
+  },
+  "blygger-studio/0.81.0": {
+   "generator": "blygger-studio/0.81.0",
+   "nodes": [
+    {
+     "origin": "https://blyg.protocol-institute.org/",
+     "title": "Protocol Institute Blyg",
+     "protocol": "0.4",
+     "updated": "2026-11-27T23:02:57Z",
+     "generator_seen": "blygger-studio/0.81.0"
+    },
+    {
+     "origin": "https://venkateshrao.com/blyg/",
+     "title": "Venkatesh Rao's Blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-21T17:43:13Z",
+     "generator_seen": "blygger-studio/0.81.0"
     }
    ],
    "protocols": [
@@ -582,8 +597,23 @@
      "origin": "https://notionparallax.co.uk/",
      "title": "Notion Parallax",
      "protocol": "0.4",
-     "updated": "2026-12-19T11:30:39Z",
+     "updated": "2026-12-21T06:04:52Z",
      "generator_seen": "notionparallax-blyg/0.1.0"
+    }
+   ],
+   "protocols": [
+    "0.4"
+   ]
+  },
+  "blygger-studio/0.63.0": {
+   "generator": "blygger-studio/0.63.0",
+   "nodes": [
+    {
+     "origin": "https://powerfantasy.xyz/blyg/",
+     "title": "PWR.fantasy",
+     "protocol": "0.4",
+     "updated": "2026-12-09T14:46:10Z",
+     "generator_seen": "blygger-studio/0.63.0"
     }
    ],
    "protocols": [
@@ -665,6 +695,21 @@
     "0.3"
    ]
   },
+  "blygger-studio/0.53.0": {
+   "generator": "blygger-studio/0.53.0",
+   "nodes": [
+    {
+     "origin": "https://vibhavbobade.xyz/blyg/",
+     "title": "Constructable Abstractables",
+     "protocol": "0.4",
+     "updated": "2026-11-04T23:41:20Z",
+     "generator_seen": "blygger-studio/0.53.0"
+    }
+   ],
+   "protocols": [
+    "0.4"
+   ]
+  },
   "kinocomputing-build/0.1": {
    "generator": "kinocomputing-build/0.1",
    "nodes": [
@@ -672,7 +717,7 @@
      "origin": "https://www.kinocomputing.com/",
      "title": "Kinocomputing",
      "protocol": "0.3",
-     "updated": "2026-12-21T05:10:27Z",
+     "updated": "2026-12-21T08:45:00Z",
      "generator_seen": "kinocomputing-build/0.1"
     }
    ],
@@ -687,7 +732,7 @@
      "origin": "https://www.msweet.net/notes/",
      "title": "Notes | Matthew McDowell-Sweet",
      "protocol": "0.3",
-     "updated": "2026-12-20T12:42:29Z",
+     "updated": "2026-12-21T07:52:54Z",
      "generator_seen": "msn-build/0.1"
     }
    ],
@@ -749,7 +794,7 @@
    "license": "NOASSERTION",
    "stars": 11,
    "forks": 10,
-   "pushed_at": "2026-12-19T09:42:52Z",
+   "pushed_at": "2026-12-21T19:25:35Z",
    "created_at": "2026-09-28T17:02:41Z",
    "archived": false,
    "homepage": "https://blygger.org",
@@ -937,7 +982,7 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-11-23T15:27:33Z",
+   "pushed_at": "2026-12-21T09:29:06Z",
    "created_at": "2026-10-06T04:50:51Z",
    "archived": false,
    "homepage": null,
@@ -1085,7 +1130,7 @@
    "license": null,
    "stars": 0,
    "forks": 1,
-   "pushed_at": "2026-12-19T11:31:18Z",
+   "pushed_at": "2026-12-21T06:05:08Z",
    "created_at": "2016-01-19T08:40:20Z",
    "archived": false,
    "homepage": "https://notionparallax.co.uk",
@@ -1096,10 +1141,10 @@
    "repo": "EricLortie/liminal-blyg",
    "description": "The Liminal development journal: official articles and a Blygger-compatible feed.",
    "language": "HTML",
-   "license": null,
+   "license": "NOASSERTION",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-05T20:20:48Z",
+   "pushed_at": "2026-12-21T20:39:56Z",
    "created_at": "2026-10-26T18:42:09Z",
    "archived": false,
    "homepage": null,
@@ -1113,7 +1158,7 @@
    "license": "MIT",
    "stars": 3,
    "forks": 0,
-   "pushed_at": "2026-12-19T07:43:59Z",
+   "pushed_at": "2026-12-21T09:03:49Z",
    "created_at": "2026-11-04T08:38:00Z",
    "archived": false,
    "homepage": null,
@@ -1174,7 +1219,7 @@
    "license": "MIT",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-20T21:39:05Z",
+   "pushed_at": "2026-12-21T15:30:30Z",
    "created_at": "2026-11-19T01:05:07Z",
    "archived": false,
    "homepage": null,
@@ -1275,7 +1320,7 @@
    "license": "MIT",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-21T05:10:29Z",
+   "pushed_at": "2026-12-21T08:47:33Z",
    "created_at": "2026-11-21T13:59:50Z",
    "archived": false,
    "homepage": null,
@@ -1289,7 +1334,7 @@
    "license": "MIT",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-17T16:45:41Z",
+   "pushed_at": "2026-12-21T20:01:50Z",
    "created_at": "2026-11-16T20:50:30Z",
    "archived": false,
    "homepage": null,
