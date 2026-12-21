@@ -7,7 +7,7 @@ Every known project that implements or extends Blygger. Listing is not endorseme
 
 ## Clients
 
-- **[Blygger Studio](https://github.com/blygger/blygger-studio)** — [@blygger](https://github.com/blygger) · live: [blyg.abhishek1point0.com](https://blyg.abhishek1point0.com/), [blyg.andrecomeau.xyz](https://blyg.andrecomeau.xyz/), [blyg.aneeshsathe.com](https://blyg.aneeshsathe.com/) and 33 more
+- **[Blygger Studio](https://github.com/blygger/blygger-studio)** — [@blygger](https://github.com/blygger) · live: [blyg.abhishek1point0.com](https://blyg.abhishek1point0.com/), [blyg.andrecomeau.xyz](https://blyg.andrecomeau.xyz/), [blyg.aneeshsathe.com](https://blyg.aneeshsathe.com/) and 35 more
 - **[blygd](https://github.com/chrisbodhi/blygd)** — [@chrisbodhi](https://github.com/chrisbodhi)
 - **[blygger-reference-client](https://github.com/ananth1100/blygger-reference-client)** — [@ananth1100](https://github.com/ananth1100)
 - **[BlyggerPress](https://github.com/ksurya/blyggerpress)** — [@ksurya](https://github.com/ksurya)
@@ -97,11 +97,6 @@ Optional features for the reference client. Each is reviewed code in the Studio 
 - `symmetrybroken-hugo/0.170.0` · live: [www.symmetrybroken.com](https://www.symmetrybroken.com/)
 - `thirdmind-blyg/0.1` · live: [ammdi.hyperphor.com/blyg](https://ammdi.hyperphor.com/blyg/)
 
-<!-- Discovered on GitHub and NOT in ecosystem/projects.toml. Triage these,
-     then add or deliberately skip each one:
-       vgururao/vgr-blyg  (via name/desc/readme)
--->
-
 ---
 
-*Checked 2026-12-13.*
+*Checked 2026-12-21.*

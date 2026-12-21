@@ -45,6 +45,8 @@ skip = [
   "chrisbodhi/newschematic",  # a site built with hugo-blyg (listed), not a project
   "akashtattva/blyg",  # the exported tree of a vanilla Blygger Studio (listing rule, session 57)
   "vgururao/newnature",
+  "vgururao/vgr-blyg",  # Venkat's private coauthor folder (voice, config, inbox), not a client (session 105)
+  "avalidurl/avalidurl",  # a GitHub profile README that lists its owner's blyg posts; reads a vanilla Blygger Studio node, not a client (listing rule, session 105)
   "patwater/pothole-portolan-blyg",  # the vanilla Blygger Studio node Pothole Portolan publishes to; the agent is listed (listing rule, session 92)  # a book project on a vanilla Blygger Studio node (listing rule, session 60)
 ]
 
