@@ -410,6 +410,18 @@ if __name__ == "__main__":
             rail_label="On this page",
             numbered_rail=False,
         )
+    # Not-found page (#4). With a top-level 404.html, Cloudflare Pages answers unknown
+    # paths with a real 404 instead of its SPA fallback (200 and the home page), so
+    # robots.txt, llms.txt and mistyped spec URLs no longer look like real files.
+    build_page(
+        ROOT / "content" / "404.md",
+        DIST / "404.html",
+        title="Page not found — Blygger",
+        description="There is no page at this address on blygger.org.",
+        prompt="~/blygger.org/404",
+        rail_label="On this page",
+        numbered_rail=False,
+    )
     build_spec_pages()
     build_notes_pages()
     # Talks (session 21) are a third genre alongside normative text and technical
