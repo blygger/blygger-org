@@ -12,6 +12,7 @@ An RFC proposes a convention or a design that more than one client would follow.
 
 | RFC | Status |
 |---|---|
+| [**RFC-12**: An update command for Studio, and the road to automatic updates](https://blyg.blygger.org/t/02adgwmt70snxxtt6zp478tr4y/) | **open** until 2027-01-23 · [GitHub](https://github.com/blygger/blygger-spec/issues/60) |
 | [**RFC-11**: Retrieval over a client's own history: an index keyed to protocol identity](https://blyg.blygger.org/t/5h5gjfwevr882mfzv6w7grxvy5/) | **open** until 2027-01-12 · [GitHub](https://github.com/blygger/blygger-spec/issues/56) |
 | [**RFC-10**: Unbundled origins: publication identity, locators, and bindings](https://blyg.blygger.org/t/63shrwsgbxj0rtnpqc3ewbx94k/) | **open** until 2027-01-12 · [GitHub](https://github.com/blygger/blygger-spec/issues/55) |
 | [**RFC-9**: A verification budget: governed where it matters, looser further out](https://blyg.blygger.org/t/67k63zfevsh05ryw3fkdw4j00m/) | **open** until 2027-01-12 · [GitHub](https://github.com/blygger/blygger-spec/issues/54) |
@@ -25,4 +26,4 @@ An RFC proposes a convention or a design that more than one client would follow.
 
 ---
 
-*Published from [blygger/blygger-spec@e4e0cca](https://github.com/blygger/blygger-spec/commit/e4e0cca).*
+*Published from [blygger/blygger-spec@24e5a98](https://github.com/blygger/blygger-spec/commit/24e5a98).*

@@ -104,4 +104,4 @@ Human-readable significance keeps its existing home: the changelog `note`
 
 ---
 
-*Published from [blygger/blygger-spec@e4e0cca](https://github.com/blygger/blygger-spec/commit/e4e0cca).*
+*Published from [blygger/blygger-spec@24e5a98](https://github.com/blygger/blygger-spec/commit/24e5a98).*
