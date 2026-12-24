@@ -104,6 +104,7 @@
   pass.
 
 ## Done
+- **2026-12-23 (later still)** — `/conformance/0.4/` published after blygger-spec #58 (spec#20 parts 2–3); `/conformance/index.json` lists 0.4, 0.3. Deployed and checked.
 - **2026-12-23 (later)** — Merged #8: conformance JSON Schemas served at their `$id` URLs, `/conformance/0.3/` (spec#20 part 1); `conformance.py` never deletes a published schema (`ce19bf1`). Deployed and checked live.
 - **2026-12-23** — Session 107 (blygger-spec DEVLOG). `publish_blyg.py` takes `"model": null` for human-written sources (RFC-12). Merged #7 (Venkat, written on a Tenstorrent Console VS Code instance): `dist/404.html`, so unknown paths return real 404s (closes #4); `/robots.txt` still answers 200 because Cloudflare's zone serves a managed one. ROADMAP row 173. Deployed.
 - **2026-12-21** — Session 105 (blygger-spec DEVLOG). Ecosystem census curated (skip `vgururao/vgr-blyg`, `avalidurl/avalidurl`); 0.81.0 announced on blyg.blygger.org; ROADMAP rows 198–201. Deployed.

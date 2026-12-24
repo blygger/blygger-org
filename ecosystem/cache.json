@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T00:40:09+00:00",
+ "checked": "2026-12-24T01:03:18+00:00",
  "census": {
   "blygpub/0.1.0": {
    "generator": "blygpub/0.1.0",
@@ -247,7 +247,7 @@
    "nodes": [
     {
      "origin": "https://blyg.chthonios.org/",
-     "title": "The Chthonios  Blyg \ud83e\udebc \ud83d\udd73\ufe0f",
+     "title": "The Chthonios  Blyg",
      "protocol": "0.4",
      "updated": "2026-12-23T20:27:42Z",
      "generator_seen": "blygger-studio/0.83.0"

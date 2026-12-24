@@ -25,4 +25,4 @@ An RFC proposes a convention or a design that more than one client would follow.
 
 ---
 
-*Published from [blygger/blygger-spec@f131496](https://github.com/blygger/blygger-spec/commit/f131496).*
+*Published from [blygger/blygger-spec@3d2a7da](https://github.com/blygger/blygger-spec/commit/3d2a7da).*
