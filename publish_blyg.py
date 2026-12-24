@@ -8,7 +8,8 @@ under Venkat's byline (the blyg's author setting), wrapped as one whole-item
 discloses it (#66 review (b)). An entry with "model": null was written by a
 person and publishes without that span; the footer stays disclosed. An entry
 with "model": null and "generated": true was written with a model its author
-chose not to name: a bare `impyrt` span, so `generated[]` names no model. A short footer, written by this script and
+chose not to name: a bare `impyrt` span, so `generated[]` names no model. An
+entry with "author": {"name", "url"} publishes under that byline (publish_as). A short footer, written by this script and
 disclosed as such, links the canonical source. A changed file republishes as a
 new version of the same item, never as a hand-edited copy.
 
@@ -110,6 +111,30 @@ class Blyg:
             sys.exit(f"{method} {path} -> {e.code}: {e.read().decode()[:500]}")
 
 
+def publish_as(blyg: "Blyg", e: dict, body: dict) -> dict:
+    """Publish, under the entry's own byline when it names one.
+
+    The studio freezes each version's byline from the blyg's author settings
+    (migration 0071) and has no per-item byline, so an entry with "author":
+    {"name", "url"} (a contributor's RFC, RFC-12 first) swaps the settings for
+    the publish and restores them in `finally`. The swap lasts one request; a
+    page cached in that window may show the contributor's name for up to 60 s.
+    """
+    who = e.get("author")
+    if not who:
+        return blyg.api("POST", f"/items/{e['id']}/publish", body)
+    s = blyg.api("GET", "/settings")
+    saved = {"authorName": s["authorName"], "authorUrl": s["authorUrl"]}
+    blyg.api("PATCH", "/settings", {"authorName": who["name"], "authorUrl": who["url"]})
+    try:
+        return blyg.api("POST", f"/items/{e['id']}/publish", body)
+    finally:
+        blyg.api("PATCH", "/settings", saved)
+        back = blyg.api("GET", "/settings")
+        if back["authorName"] != saved["authorName"] or back["authorUrl"] != saved["authorUrl"]:
+            sys.exit(f"byline NOT restored: settings show {back['authorName']!r} {back['authorUrl']!r}")
+
+
 def main() -> None:
     create_only, dry = "--create" in sys.argv, "--dry-run" in sys.argv
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv[:-1] else None
@@ -136,7 +161,7 @@ def main() -> None:
         rev = blyg.api("GET", f"/items/{e['id']}")["revision"]
         rev = blyg.api("PATCH", f"/items/{e['id']}", {"contentMd": text, "expectedRevision": rev})["revision"]
         note = e["notes"]["first" if not e.get("version") else "revision"]
-        pub = blyg.api("POST", f"/items/{e['id']}/publish", {"note": note, "expectedRevision": rev})
+        pub = publish_as(blyg, e, {"note": note, "expectedRevision": rev})
         v = pub["version"]
         if e.get("pin"):
             blyg.api("PUT", f"/items/{e['id']}/versions/{v}/pin", {"expectedRevision": pub["revision"]})
