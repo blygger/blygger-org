@@ -217,4 +217,4 @@ is a different document: [docs/roadmap.md](https://github.com/blygger/blygger-sp
 
 ---
 
-*Published from [blygger/blygger-spec@dc42789](https://github.com/blygger/blygger-spec/commit/dc42789).*
+*Published from [blygger/blygger-spec@f131496](https://github.com/blygger/blygger-spec/commit/f131496).*
