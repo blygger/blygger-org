@@ -1,0 +1,36 @@
+{
+  "version": "0.3",
+  "source": "https://github.com/blygger/blygger-spec/tree/dc42789/conformance/schemas/schemas",
+  "schemas": [
+    {
+      "file": "advisory.schema.json",
+      "$id": "https://blygger.org/conformance/0.3/advisory.schema.json",
+      "title": "Advisory layer (SHOULD / RECOMMENDED)"
+    },
+    {
+      "file": "defs.schema.json",
+      "$id": "https://blygger.org/conformance/0.3/defs.schema.json",
+      "title": "Blygger 0.3 shared definitions"
+    },
+    {
+      "file": "index.schema.json",
+      "$id": "https://blygger.org/conformance/0.3/index.schema.json",
+      "title": "Archive index — items/index.json"
+    },
+    {
+      "file": "item.schema.json",
+      "$id": "https://blygger.org/conformance/0.3/item.schema.json",
+      "title": "Item document — items/{id}.json"
+    },
+    {
+      "file": "manifest.schema.json",
+      "$id": "https://blygger.org/conformance/0.3/manifest.schema.json",
+      "title": "Manifest — blyg.json"
+    },
+    {
+      "file": "pinned.schema.json",
+      "$id": "https://blygger.org/conformance/0.3/pinned.schema.json",
+      "title": "Pinned version — items/{id}/v{n}.json"
+    }
+  ]
+}

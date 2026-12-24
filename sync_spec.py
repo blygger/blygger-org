@@ -23,6 +23,8 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from conformance import SchemaSyncError, sync_schemas
+
 ROOT = Path(__file__).parent
 SPEC_REPO = ROOT / ".." / "blygger-spec"
 CONTENT_SPEC = ROOT / "content" / "spec"
@@ -566,6 +568,20 @@ def sync_guide() -> None:
     print(f"  wrote {out.relative_to(ROOT)}")
 
 
+def sync_conformance() -> None:
+    """Publish blygger-spec's conformance JSON Schemas at their $id URLs,
+    blygger.org/conformance/<version>/ (blygger-spec#20). conformance.py does
+    the work; published versions are never rewritten."""
+    src = SPEC_REPO / "conformance" / "schemas" / "schemas"
+    source_url = f"https://github.com/{GITHUB_REPO}/tree/{spec_repo_sha()}/conformance/schemas/schemas"
+    try:
+        changed = sync_schemas(src, ROOT / "content" / "conformance", source_url)
+    except SchemaSyncError as exc:
+        sys.exit(f"ERROR: conformance schemas not published:\n{exc}")
+    for path in changed:
+        print(f"  {'wrote' if path.exists() else 'deleted'} {path.relative_to(ROOT)}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("mode", nargs="?", default="latest", choices=["latest", "snapshot"])
@@ -594,6 +610,7 @@ def main() -> None:
     sync_rfcs()
     sync_roadmap()
     sync_guide()
+    sync_conformance()
 
 
 if __name__ == "__main__":
