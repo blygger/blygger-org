@@ -18,10 +18,12 @@ The schemas $ref each other by relative file name ("defs.schema.json#/$defs/id")
 so a version's files must be published side by side, byte for byte — bytes are
 copied, never re-serialized, or the relative refs stop resolving.
 
-Permanence rule: a published version is frozen. Only version directories
-present in the current source are created, written or pruned; when
-blygger-spec later moves its schemas to /0.4/ $ids, the already-published
-/0.3/ files stay exactly as they are.
+Permanence rule: a published schema URL never goes away. The sync never
+deletes a published file: a schema that leaves the source (moved to a newer
+version, or renamed) stays served at its old $id and stays in its version's
+index.json. Version directories absent from the source are never touched at
+all. A schema still in the source may be corrected in place while its
+version is current (session 107, Venkat; review of #8).
 
 Invalid source files raise SchemaSyncError naming every problem, and nothing
 is written — a half-published version would be worse than none. Nothing is
@@ -105,10 +107,11 @@ def sync_schemas(src_dir: Path, out_dir: Path, source_url: str) -> list[Path]:
     Validates every candidate file first; if any fail, raises SchemaSyncError
     naming every problem and writes nothing. Then, for each version present in
     the source: writes each schema's original bytes (only when missing or
-    different), deletes *.schema.json files the source no longer carries, and
-    writes index.json. Version directories absent from the source are never
-    touched — published versions are permanent. Returns the sorted paths
-    written or deleted; a second identical run returns [].
+    different) and writes index.json listing every schema published in that
+    version, including any the source no longer carries. Nothing is ever
+    deleted, and version directories absent from the source are never
+    touched. Returns the sorted paths written; a second identical run
+    returns [].
     """
     if not src_dir.is_dir():
         return []
@@ -132,20 +135,22 @@ def sync_schemas(src_dir: Path, out_dir: Path, source_url: str) -> list[Path]:
     for version in sorted(by_version, key=version_key):
         version_dir = out_dir / version
         version_dir.mkdir(parents=True, exist_ok=True)
-        names = {entry["name"] for entry in by_version[version]}
+        listed = {entry["name"]: entry for entry in by_version[version]}
         for entry in sorted(by_version[version], key=lambda e: e["name"]):
             if _write_if_changed(version_dir / entry["name"], entry["data"]):
                 changed.append(version_dir / entry["name"])
-        for stale in sorted(version_dir.glob("*.schema.json"), key=lambda p: p.name):
-            if stale.name not in names:
-                stale.unlink()
-                changed.append(stale)
+        # A schema published earlier and since gone from the source is kept,
+        # and stays listed (read back from its published bytes).
+        for kept in sorted(version_dir.glob("*.schema.json"), key=lambda p: p.name):
+            if kept.name not in listed:
+                entry, _ = _read_schema(kept)
+                listed[kept.name] = entry or {"name": kept.name, "id": None, "title": None}
         index = {
             "version": version,
             "source": source_url,
             "schemas": [
                 {"file": e["name"], "$id": e["id"], "title": e["title"]}
-                for e in sorted(by_version[version], key=lambda e: e["name"])
+                for e in sorted(listed.values(), key=lambda e: e["name"])
             ],
         }
         if _write_if_changed(version_dir / INDEX_NAME, _dumps(index)):

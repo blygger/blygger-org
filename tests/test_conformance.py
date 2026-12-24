@@ -109,7 +109,7 @@ class SyncSchemasTests(unittest.TestCase):
         self.assertEqual(conformance.sync_schemas(self.src, self.out, SOURCE_URL), [])
         self.assertEqual({p: p.read_bytes() for p in self.out.rglob("*") if p.is_file()}, before)
 
-    def test_removed_schema_deleted_and_old_version_untouched(self):
+    def test_removed_schema_kept_and_old_version_untouched(self):
         for name in ("advisory", "defs", "item", "manifest"):
             write(self.src / f"{name}.schema.json", schema_text(f"{name}.schema.json", "0.3", f"Blygger {name}"))
         conformance.sync_schemas(self.src, self.out, SOURCE_URL)
@@ -120,18 +120,22 @@ class SyncSchemasTests(unittest.TestCase):
         write(old / "ghost.schema.json", '{"$id": "https://blygger.org/conformance/0.2/ghost.schema.json"}')
         write(old / "index.json", '{"version": "0.2"}')
         old_before = {p.name: p.read_bytes() for p in old.iterdir()}
+        published = (self.out / "0.3" / "manifest.schema.json").read_bytes()
         (self.src / "manifest.schema.json").unlink()
         changed = conformance.sync_schemas(self.src, self.out, SOURCE_URL)
-        self.assertEqual(changed, sorted([
-            self.out / "0.3" / "index.json",              # the index loses its manifest row
-            self.out / "0.3" / "manifest.schema.json",    # the deleted schema
-        ], key=str))
-        self.assertFalse((self.out / "0.3" / "manifest.schema.json").exists())
+        # A published schema URL never goes away: the file the source dropped
+        # stays, byte for byte, and stays in the index. Nothing changes.
+        self.assertEqual(changed, [])
+        self.assertEqual((self.out / "0.3" / "manifest.schema.json").read_bytes(), published)
         for name in ("advisory", "defs", "item"):
             self.assertTrue((self.out / "0.3" / f"{name}.schema.json").is_file())
         index = json.loads((self.out / "0.3" / "index.json").read_text("utf-8"))
         self.assertEqual([s["file"] for s in index["schemas"]],
-                         ["advisory.schema.json", "defs.schema.json", "item.schema.json"])
+                         ["advisory.schema.json", "defs.schema.json", "item.schema.json",
+                          "manifest.schema.json"])
+        manifest_row = index["schemas"][-1]
+        self.assertEqual(manifest_row["$id"], "https://blygger.org/conformance/0.3/manifest.schema.json")
+        self.assertEqual(manifest_row["title"], "Blygger manifest")
         self.assertEqual({p.name: p.read_bytes() for p in old.iterdir()}, old_before)
 
     def test_version_bump_leaves_old_version_alone(self):

@@ -571,7 +571,7 @@ def sync_guide() -> None:
 def sync_conformance() -> None:
     """Publish blygger-spec's conformance JSON Schemas at their $id URLs,
     blygger.org/conformance/<version>/ (blygger-spec#20). conformance.py does
-    the work; published versions are never rewritten."""
+    the work; a published schema file is never deleted."""
     src = SPEC_REPO / "conformance" / "schemas" / "schemas"
     source_url = f"https://github.com/{GITHUB_REPO}/tree/{spec_repo_sha()}/conformance/schemas/schemas"
     try:
@@ -579,7 +579,7 @@ def sync_conformance() -> None:
     except SchemaSyncError as exc:
         sys.exit(f"ERROR: conformance schemas not published:\n{exc}")
     for path in changed:
-        print(f"  {'wrote' if path.exists() else 'deleted'} {path.relative_to(ROOT)}")
+        print(f"  wrote {path.relative_to(ROOT)}")
 
 
 def main() -> None:
