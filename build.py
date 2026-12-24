@@ -21,6 +21,7 @@ except ImportError:
     sys.exit("markdown not installed.\nRun: /opt/homebrew/bin/python3 -m pip install markdown --break-system-packages")
 
 from build_talk import build_talks
+from conformance import copy_conformance
 
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
@@ -443,4 +444,8 @@ if __name__ == "__main__":
     print("  tabs.js  ->  dist/tabs.js")
     shutil.copyfile(ROOT / "roadmap-filter.js", DIST / "roadmap-filter.js")
     print("  roadmap-filter.js  ->  dist/roadmap-filter.js")
+    # Conformance schemas (blygger-spec#20), synced into content/conformance/ by
+    # sync_spec.py and served at their $id URLs.
+    for path in copy_conformance(ROOT / "content" / "conformance", DIST / "conformance"):
+        print(f"  {path.relative_to(ROOT)}")
     print("Done.")
