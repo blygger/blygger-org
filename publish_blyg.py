@@ -6,7 +6,9 @@ The git file is the single source. Each file in the map is published as a thread
 under Venkat's byline (the blyg's author setting), wrapped as one whole-item
 `impyrt` span naming the model(s) that wrote it, so the item's `generated[]`
 discloses it (#66 review (b)). An entry with "model": null was written by a
-person and publishes without that span; the footer stays disclosed. A short footer, written by this script and
+person and publishes without that span; the footer stays disclosed. An entry
+with "model": null and "generated": true was written with a model its author
+chose not to name: a bare `impyrt` span, so `generated[]` names no model. A short footer, written by this script and
 disclosed as such, links the canonical source. A changed file republishes as a
 new version of the same item, never as a hand-edited copy.
 
@@ -38,11 +40,13 @@ GITHUB = "https://github.com/blygger/blygger-spec/blob/main/"
 FOOTER_MODEL = "claude-opus-5-5"  # wrote the footer template below
 
 
-def wrap(model: str | None, text: str) -> str:
+def wrap(model: str | None, text: str, generated: bool = False) -> str:
     # A human-written source (an RFC by a contributor) has "model": null and
     # publishes as plain text, with no generated span (RFC-12, session 107).
+    # "generated": true with no model is disclosed without naming one (RFC-12,
+    # at Kyle Mathews' request on studio#243, session 108).
     if not model:
-        return text.strip()
+        return f"[TK]impyrt=\n{text.strip()}\n[/TK]" if generated else text.strip()
     return f"[TK]impyrt {model}=\n{text.strip()}\n[/TK]"
 
 
@@ -75,11 +79,11 @@ def content(entry: dict) -> str:
     out, at = [], 0
     for m in QUOTE.finditer(body):
         if body[at:m.start()].strip():
-            out.append(wrap(entry.get("model"), body[at:m.start()]))
+            out.append(wrap(entry.get("model"), body[at:m.start()], entry.get("generated", False)))
         out.append(f"![[{m.group(1)}]]\n{m.group(2)}".rstrip())
         at = m.end()
     if body[at:].strip():
-        out.append(wrap(entry.get("model"), body[at:]))
+        out.append(wrap(entry.get("model"), body[at:], entry.get("generated", False)))
     # No trailing newline: blygger-studio 0.34.0 renders a final impyrt scope
     # followed by a single newline as an inline span instead of a block.
     return "\n\n".join(out) + "\n\n" + wrap(FOOTER_MODEL, footer(entry))
