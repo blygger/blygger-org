@@ -590,4 +590,4 @@ addressable authors, AI constructs on the wire, and content-addressed identity.
 
 ---
 
-*Published from [blygger/blygger-spec@eace4e4](https://github.com/blygger/blygger-spec/commit/eace4e4).*
+*Published from [blygger/blygger-spec@dc42789](https://github.com/blygger/blygger-spec/commit/dc42789).*
