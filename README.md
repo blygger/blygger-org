@@ -22,7 +22,7 @@ Pages (project `blygger-org`) via `deploy.sh` (gitignored — holds the deploy
 token; see `Code/.env.keys`).
 
 ```bash
-/opt/homebrew/bin/python3 build.py   # render content/ -> dist/
+~/.local/venvs/blygger-org/bin/python build.py   # render content/ -> dist/ (venv: see requirements.txt)
 ./deploy.sh                          # build + wrangler pages deploy
 ```
 

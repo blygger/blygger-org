@@ -1,0 +1,7 @@
+# Packages for build.py (and build_talk.py). Install into the project venv:
+#   /opt/homebrew/bin/python3.15 -m venv ~/.local/venvs/blygger-org
+#   ~/.local/venvs/blygger-org/bin/python -m pip install -r requirements.txt
+# Pinned to the versions that rendered the live site (2026-12-24); a Markdown
+# upgrade can change the spec pages (nested lists), so bump deliberately.
+Markdown==3.11.4
+PyYAML==6.0.4
