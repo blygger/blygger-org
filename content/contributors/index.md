@@ -293,6 +293,11 @@ the live blygs they serve.
 - **Philipp Nagel** — [@philippnagel](https://github.com/philippnagel).
   [Blygs Explorer](https://www.blygs.com/), a read-only explorer of the
   thicket with a JSON API and an MCP server.
+- **Ivo Velitchkov** — [@kvistgaard](https://github.com/kvistgaard).
+  [blygoth](https://github.com/kvistgaard/blygoth), a client that runs on
+  GitHub without a server: posts are Markdown files, published as a static
+  blyg at [velitchkov.eu/blyg](https://velitchkov.eu/blyg/), with copies to
+  Bluesky and Mastodon.
 
 ### Clients known only by their blygs
 

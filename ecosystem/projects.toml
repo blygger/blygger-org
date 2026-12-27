@@ -250,6 +250,14 @@ summary = "A browser extension with a small server on your own computer: highlig
 submitted = "angadhn, blygger-org#6 (2026-11-26 UTC)"
 
 [[project]]
+repo = "kvistgaard/blygoth"
+category = "client"
+generator = "blygoth/0.1.0"
+live = "https://velitchkov.eu/blyg/"
+summary = "Ivo Velitchkov's serverless client: notes and threads written as Markdown files on GitHub are published as a static blyg on GitHub Pages, with following, mention discovery, JSON-LD descriptions and copies to Bluesky and Mastodon. Publishes protocol 0.4; an Android and desktop app is in development."
+submitted = "kvistgaard, blygger-org#9 (2026-12-26 UTC)"
+
+[[project]]
 repo = "florianlohse/blyg-obsidian"
 name = "Blyg for Obsidian"
 category = "tool"

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T05:44:37+00:00",
+ "checked": "2026-12-27T22:38:27+00:00",
  "census": {
   "blygpub/0.1.0": {
    "generator": "blygpub/0.1.0",
@@ -8,7 +8,7 @@
      "origin": "https://akkartik.name/bliki/",
      "title": "Kartik Agaram",
      "protocol": "0.4",
-     "updated": "2026-12-24T00:06:00Z",
+     "updated": "2026-12-27T15:38:53Z",
      "generator_seen": "blygpub/0.1.0"
     }
    ],
@@ -23,7 +23,7 @@
      "origin": "https://ammdi.hyperphor.com/blyg/",
      "title": "AMMDI Blyg",
      "protocol": "0.3",
-     "updated": "2026-12-22T23:54:42Z",
+     "updated": "2026-12-27T01:03:30Z",
      "generator_seen": "thirdmind-blyg/0.1"
     }
    ],
@@ -113,99 +113,22 @@
     "0.4"
    ]
   },
-  "blygger-studio/0.80.0": {
-   "generator": "blygger-studio/0.80.0",
+  "blygger-studio/0.83.0": {
+   "generator": "blygger-studio/0.83.0",
    "nodes": [
     {
      "origin": "https://blyg.aneeshsathe.com/",
      "title": "And Yet Here We Are \ud83d\ude80",
      "protocol": "0.4",
-     "updated": "2026-12-24T02:31:40Z",
-     "generator_seen": "blygger-studio/0.80.0"
+     "updated": "2026-12-27T06:16:38Z",
+     "generator_seen": "blygger-studio/0.83.0"
     },
     {
-     "origin": "https://blyg.anthonymaiorana.com/",
-     "title": "Notes by Tony Maiorana",
+     "origin": "https://blyg.chthonios.org/",
+     "title": "The Chthonios  Blyg",
      "protocol": "0.4",
-     "updated": "2026-12-22T16:37:03Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.bricolage.io/",
-     "title": "Kyle's blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-21T17:02:50Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.daveomeara.com/",
-     "title": "The Problematic \"I\"",
-     "protocol": "0.4",
-     "updated": "2026-12-20T16:37:04Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.electric-sheep.info/",
-     "title": "Electric Sheep",
-     "protocol": "0.4",
-     "updated": "2026-10-30T23:42:44Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.florianlohse.com/",
-     "title": "Florian Lohse's Blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-17T06:06:02Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.fredcy.com/",
-     "title": "FREDCY Blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-02T15:32:53Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.pioneeringspirit.xyz/",
-     "title": "Pioneering Spirit (Blyg)",
-     "protocol": "0.4",
-     "updated": "2026-12-23T20:32:33Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://blyg.worldmachines.org/",
-     "title": "worldmachines.org",
-     "protocol": "0.4",
-     "updated": "2026-12-23T14:08:33Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://burrow.aneeshsathe.com/",
-     "title": "Burrow - The first desktop blyg client",
-     "protocol": "0.4",
-     "updated": "2026-12-16T04:39:20Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://caseyjr.org/blyg/",
-     "title": "Mike Casey's Blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-23T18:27:54Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://fieldnotes.rbgriggs.com/",
-     "title": "High Dimensional Field Notes",
-     "protocol": "0.4",
-     "updated": "2026-12-22T17:33:47Z",
-     "generator_seen": "blygger-studio/0.80.0"
-    },
-    {
-     "origin": "https://potholeportolan.org/",
-     "title": "Pothole Portolan",
-     "protocol": "0.4",
-     "updated": "2026-12-18T04:57:25Z",
-     "generator_seen": "blygger-studio/0.80.0"
+     "updated": "2026-12-27T20:16:03Z",
+     "generator_seen": "blygger-studio/0.83.0"
     }
    ],
    "protocols": [
@@ -227,6 +150,84 @@
     "0.4"
    ]
   },
+  "blygger-studio/0.80.0": {
+   "generator": "blygger-studio/0.80.0",
+   "nodes": [
+    {
+     "origin": "https://blyg.anthonymaiorana.com/",
+     "title": "Notes by Tony Maiorana",
+     "protocol": "0.4",
+     "updated": "2026-12-22T16:37:03Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://blyg.bricolage.io/",
+     "title": "Kyle's blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-27T18:01:34Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://blyg.daveomeara.com/",
+     "title": "The Problematic \"I\"",
+     "protocol": "0.4",
+     "updated": "2026-12-20T16:37:04Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://blyg.electric-sheep.info/",
+     "title": "Electric Sheep",
+     "protocol": "0.4",
+     "updated": "2026-12-27T22:30:14Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://blyg.florianlohse.com/",
+     "title": "Florian Lohse's Blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-26T20:41:12Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://blyg.fredcy.com/",
+     "title": "FREDCY Blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-02T15:32:53Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://blyg.pioneeringspirit.xyz/",
+     "title": "Pioneering Spirit (Blyg)",
+     "protocol": "0.4",
+     "updated": "2026-12-27T19:46:57Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://caseyjr.org/blyg/",
+     "title": "Mike Casey's Blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-26T14:58:56Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://fieldnotes.rbgriggs.com/",
+     "title": "High Dimensional Field Notes",
+     "protocol": "0.4",
+     "updated": "2026-12-22T17:33:47Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    },
+    {
+     "origin": "https://potholeportolan.org/",
+     "title": "Pothole Portolan",
+     "protocol": "0.4",
+     "updated": "2026-12-18T04:57:25Z",
+     "generator_seen": "blygger-studio/0.80.0"
+    }
+   ],
+   "protocols": [
+    "0.4"
+   ]
+  },
   "blygger-studio/0.72.2": {
    "generator": "blygger-studio/0.72.2",
    "nodes": [
@@ -236,42 +237,6 @@
      "protocol": "0.4",
      "updated": "2026-11-14T01:13:59Z",
      "generator_seen": "blygger-studio/0.72.2"
-    }
-   ],
-   "protocols": [
-    "0.4"
-   ]
-  },
-  "blygger-studio/0.83.0": {
-   "generator": "blygger-studio/0.83.0",
-   "nodes": [
-    {
-     "origin": "https://blyg.chthonios.org/",
-     "title": "The Chthonios  Blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-23T20:27:42Z",
-     "generator_seen": "blygger-studio/0.83.0"
-    },
-    {
-     "origin": "https://blyg.jdbb.net/",
-     "title": "[jdbb] studio blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-23T21:05:45Z",
-     "generator_seen": "blygger-studio/0.83.0"
-    },
-    {
-     "origin": "https://blyg.protocol-institute.org/",
-     "title": "Protocol Institute Blyg",
-     "protocol": "0.4",
-     "updated": "2026-11-27T23:02:57Z",
-     "generator_seen": "blygger-studio/0.83.0"
-    },
-    {
-     "origin": "https://venkateshrao.com/blyg/",
-     "title": "Venkatesh Rao's Blyg",
-     "protocol": "0.4",
-     "updated": "2026-12-24T04:27:45Z",
-     "generator_seen": "blygger-studio/0.83.0"
     }
    ],
    "protocols": [
@@ -366,6 +331,49 @@
     "0.4"
    ]
   },
+  "blygger-studio/0.86.0": {
+   "generator": "blygger-studio/0.86.0",
+   "nodes": [
+    {
+     "origin": "https://blyg.jdbb.net/",
+     "title": "[jdbb] studio blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-27T22:26:39Z",
+     "generator_seen": "blygger-studio/0.86.0"
+    },
+    {
+     "origin": "https://blyg.protocol-institute.org/",
+     "title": "Protocol Institute Blyg",
+     "protocol": "0.4",
+     "updated": "2026-11-27T23:02:57Z",
+     "generator_seen": "blygger-studio/0.86.0"
+    },
+    {
+     "origin": "https://blyg.worldmachines.org/",
+     "title": "worldmachines.org",
+     "protocol": "0.4",
+     "updated": "2026-12-27T13:44:24Z",
+     "generator_seen": "blygger-studio/0.86.0"
+    },
+    {
+     "origin": "https://burrow.aneeshsathe.com/",
+     "title": "Burrow - The first desktop blyg client",
+     "protocol": "0.4",
+     "updated": "2026-12-27T21:59:23Z",
+     "generator_seen": "blygger-studio/0.86.0"
+    },
+    {
+     "origin": "https://venkateshrao.com/blyg/",
+     "title": "Venkatesh Rao's Blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-27T22:22:47Z",
+     "generator_seen": "blygger-studio/0.86.0"
+    }
+   ],
+   "protocols": [
+    "0.4"
+   ]
+  },
   "blygger-studio/0.60.0": {
    "generator": "blygger-studio/0.60.0",
    "nodes": [
@@ -417,7 +425,7 @@
      "origin": "https://blyg.stephenreid.net/",
      "title": "Stephen Reid's blyg",
      "protocol": "0.4",
-     "updated": "2026-12-18T23:01:21Z",
+     "updated": "2026-12-25T10:06:44Z",
      "generator_seen": "blygger-studio/0.75.0"
     }
    ],
@@ -522,7 +530,7 @@
      "origin": "https://bradydale.com/blyg/",
      "title": "Brady Dale's blyg",
      "protocol": "0.4",
-     "updated": "2026-12-23T17:59:00Z",
+     "updated": "2026-12-26T20:28:38Z",
      "generator_seen": "Blynger/0.15.11"
     }
    ],
@@ -597,7 +605,7 @@
      "origin": "https://newschematic.org/blyg/",
      "title": "New Schematic",
      "protocol": "0.4",
-     "updated": "2026-11-22T02:32:31Z",
+     "updated": "2026-12-18T18:15:31Z",
      "generator_seen": "hugo-blyg/0.4.0"
     }
    ],
@@ -650,15 +658,15 @@
     "0.3"
    ]
   },
-  "blyxt/0.2.0": {
-   "generator": "blyxt/0.2.0",
+  "blygger-studio/0.85.0": {
+   "generator": "blygger-studio/0.85.0",
    "nodes": [
     {
      "origin": "https://rslantonie.com/blyg/",
      "title": "mundane stem",
      "protocol": "0.4",
-     "updated": "2026-12-23T05:39:26Z",
-     "generator_seen": "blyxt/0.2.0"
+     "updated": "2026-12-26T14:56:28Z",
+     "generator_seen": "blygger-studio/0.85.0"
     }
    ],
    "protocols": [
@@ -695,6 +703,21 @@
     "0.3"
    ]
   },
+  "blygoth/0.1.0": {
+   "generator": "blygoth/0.1.0",
+   "nodes": [
+    {
+     "origin": "https://velitchkov.eu/blyg/",
+     "title": "Ivo's Blyg",
+     "protocol": "0.4",
+     "updated": "2026-12-27T13:34:42Z",
+     "generator_seen": "blygoth/0.1.0"
+    }
+   ],
+   "protocols": [
+    "0.4"
+   ]
+  },
   "kinocomputing-build/0.1": {
    "generator": "kinocomputing-build/0.1",
    "nodes": [
@@ -702,7 +725,7 @@
      "origin": "https://www.kinocomputing.com/",
      "title": "Kinocomputing",
      "protocol": "0.3",
-     "updated": "2026-12-24T05:11:34Z",
+     "updated": "2026-12-27T10:45:00Z",
      "generator_seen": "kinocomputing-build/0.1"
     }
    ],
@@ -717,7 +740,7 @@
      "origin": "https://www.msweet.net/notes/",
      "title": "Notes | Matthew McDowell-Sweet",
      "protocol": "0.3",
-     "updated": "2026-12-23T22:34:34Z",
+     "updated": "2026-12-27T19:19:27Z",
      "generator_seen": "msn-build/0.1"
     }
    ],
@@ -779,7 +802,7 @@
    "license": "NOASSERTION",
    "stars": 11,
    "forks": 11,
-   "pushed_at": "2026-12-23T23:49:59Z",
+   "pushed_at": "2026-12-26T18:21:27Z",
    "created_at": "2026-09-28T17:02:41Z",
    "archived": false,
    "homepage": "https://blygger.org",
@@ -835,7 +858,7 @@
    "license": "MIT",
    "stars": 4,
    "forks": 3,
-   "pushed_at": "2026-12-16T04:39:59Z",
+   "pushed_at": "2026-12-27T21:58:34Z",
    "created_at": "2026-09-25T15:44:30Z",
    "archived": false,
    "homepage": "https://aneeshsathe.github.io/blygger-desktop/",
@@ -967,7 +990,7 @@
    "license": null,
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-21T09:29:06Z",
+   "pushed_at": "2026-12-27T11:27:43Z",
    "created_at": "2026-10-06T04:50:51Z",
    "archived": false,
    "homepage": null,
@@ -1129,7 +1152,7 @@
    "license": "NOASSERTION",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-23T16:02:06Z",
+   "pushed_at": "2026-12-25T05:32:22Z",
    "created_at": "2026-10-26T18:42:09Z",
    "archived": false,
    "homepage": null,
@@ -1190,7 +1213,7 @@
    "license": "MIT",
    "stars": 2,
    "forks": 0,
-   "pushed_at": "2026-12-19T23:41:18Z",
+   "pushed_at": "2026-12-27T22:16:20Z",
    "created_at": "2026-11-20T17:55:23Z",
    "archived": false,
    "homepage": "https://blyglet.com",
@@ -1204,7 +1227,7 @@
    "license": "MIT",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-23T22:59:53Z",
+   "pushed_at": "2026-12-27T22:19:21Z",
    "created_at": "2026-11-19T01:05:07Z",
    "archived": false,
    "homepage": null,
@@ -1218,7 +1241,7 @@
    "license": "MIT",
    "stars": 20,
    "forks": 1,
-   "pushed_at": "2026-12-24T00:18:02Z",
+   "pushed_at": "2026-12-26T14:54:46Z",
    "created_at": "2026-03-30T15:37:48Z",
    "archived": false,
    "homepage": "https://botference.com",
@@ -1275,7 +1298,7 @@
    "license": "Apache-2.0",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-22T04:14:51Z",
+   "pushed_at": "2026-12-25T06:55:27Z",
    "created_at": "2026-11-26T08:58:48Z",
    "archived": false,
    "homepage": null,
@@ -1305,7 +1328,7 @@
    "license": "MIT",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-12-24T05:11:36Z",
+   "pushed_at": "2026-12-27T19:15:55Z",
    "created_at": "2026-11-21T13:59:50Z",
    "archived": false,
    "homepage": null,
@@ -1319,7 +1342,7 @@
    "license": "MIT",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-21T20:01:50Z",
+   "pushed_at": "2026-12-27T04:14:02Z",
    "created_at": "2026-11-16T20:50:30Z",
    "archived": false,
    "homepage": null,
@@ -1391,6 +1414,20 @@
    "forks": 0,
    "pushed_at": "2026-12-15T08:43:11Z",
    "created_at": "2026-12-02T22:44:37Z",
+   "archived": false,
+   "homepage": null,
+   "topics": [],
+   "default_branch": "main"
+  },
+  "kvistgaard/blygoth": {
+   "repo": "kvistgaard/blygoth",
+   "description": "A Blygger client that publishes your notes and threads with GitHub Pages and cross-posts them to Bluesky, Mastodon and other social media.",
+   "language": "JavaScript",
+   "license": "Apache-2.0",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-27T20:25:06Z",
+   "created_at": "2026-12-26T09:50:30Z",
    "archived": false,
    "homepage": null,
    "topics": [],
