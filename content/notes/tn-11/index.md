@@ -1183,4 +1183,4 @@ for.
 
 ---
 
-*Published from [blygger/blygger-spec@d8b089f](https://github.com/blygger/blygger-spec/commit/d8b089f).*
+*Published from [blygger/blygger-spec@8a4a28b](https://github.com/blygger/blygger-spec/commit/8a4a28b).*

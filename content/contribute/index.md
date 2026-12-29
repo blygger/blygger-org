@@ -165,4 +165,4 @@ When an issue is accepted, it gets a row in the [public roadmap](https://blygger
 
 ---
 
-*This is [TN-8](/notes/tn-8/), published from [blygger-spec@d8b089f](https://github.com/blygger/blygger-spec/blob/d8b089f/docs/notes/tn-8-where-does-my-change-belong.md).*
+*This is [TN-8](/notes/tn-8/), published from [blygger-spec@8a4a28b](https://github.com/blygger/blygger-spec/blob/8a4a28b/docs/notes/tn-8-where-does-my-change-belong.md).*
