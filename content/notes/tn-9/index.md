@@ -284,4 +284,4 @@ self-asserted provenance.
 
 ---
 
-*Published from [blygger/blygger-spec@8a4a28b](https://github.com/blygger/blygger-spec/commit/8a4a28b).*
+*Published from [blygger/blygger-spec@acec658](https://github.com/blygger/blygger-spec/commit/acec658).*

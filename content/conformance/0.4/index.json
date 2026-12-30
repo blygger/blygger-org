@@ -1,6 +1,6 @@
 {
   "version": "0.4",
-  "source": "https://github.com/blygger/blygger-spec/tree/8a4a28b/conformance/schemas/schemas",
+  "source": "https://github.com/blygger/blygger-spec/tree/acec658/conformance/schemas/schemas",
   "schemas": [
     {
       "file": "advisory.schema.json",
