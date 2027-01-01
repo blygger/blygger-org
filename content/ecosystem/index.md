@@ -17,11 +17,13 @@ Every known project that implements or extends Blygger. Listing is not endorseme
 - **[caseyjr-blyg](https://caseyjr.org/blyg/)** · retired
 - **[sachin-blyg](https://blyg.sachinbenny.xyz/)** · live: [blyg.sachinbenny.xyz](https://blyg.sachinbenny.xyz/)
 - **[thinking.drwip.com's client](https://thinking.drwip.com/blyg/)** · live: [thinking.drwip.com/blyg](https://thinking.drwip.com/blyg/)
+- **[writing-workbench-blygger](https://github.com/natestheman002/writing-workbench-blygger)** — Nathan Grouns ([@natestheman002](https://github.com/natestheman002)) · live: [natestheman002.github.io](https://natestheman002.github.io/)
 
 ## Bespoke builds
 
 - **[Ben Mayhew's blyg](https://github.com/Allethrin/benmayhew.com)** — [@Allethrin](https://github.com/Allethrin) · live: [benmayhew.com/blyg](https://benmayhew.com/blyg/)
 - **[cchalc-site](https://github.com/cchalc/site)** — [@cchalc](https://github.com/cchalc) · live: [featherandwire.dev/blyg](https://featherandwire.dev/blyg/)
+- **[jarrett + blyg-bridge](https://github.com/therealadam/jarrett)** — Adam Keys ([@therealadam](https://github.com/therealadam)) · live: [blyg.therealadam.com](https://blyg.therealadam.com/)
 - **[msn](https://github.com/msmsim/msn)** — [@msmsim](https://github.com/msmsim) · live: [www.msweet.net/notes](https://www.msweet.net/notes/)
 - **[Notion Parallax](https://github.com/notionparallax/blog)** — [@notionparallax](https://github.com/notionparallax) · live: [notionparallax.co.uk](https://notionparallax.co.uk/)
 - **[Shingai Thornton's blyg](https://github.com/rsthornton/blyg)** — [@rsthornton](https://github.com/rsthornton) · live: [blyg.shingai.xyz](https://blyg.shingai.xyz/)
@@ -98,12 +100,6 @@ Optional features for the reference client. Each is reviewed code in the Studio 
 - `symmetrybroken-hugo/0.170.0` · live: [www.symmetrybroken.com](https://www.symmetrybroken.com/)
 - `thirdmind-blyg/0.1` · live: [ammdi.hyperphor.com/blyg](https://ammdi.hyperphor.com/blyg/)
 
-<!-- Discovered on GitHub and NOT in ecosystem/projects.toml. Triage these,
-     then add or deliberately skip each one:
-       curiouscodex/doona-ipfs  (via name/desc/readme)
-       natestheman002/writing-workbench-blygger  (via name/desc/readme)
--->
-
 ---
 
-*Checked 2026-12-30.*
+*Checked 2027-01-01.*

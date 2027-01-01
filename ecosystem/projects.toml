@@ -42,6 +42,7 @@
 # Repos the GitHub search finds that are deliberately NOT listed, so the sync
 # stops reporting them. Each needs a reason.
 skip = [
+  "curiouscodex/doona-ipfs",  # mirrors a vanilla Studio blyg (blyg.doona.sh) to IPFS; not a client (listing rule, session 111)
   "chrisbodhi/newschematic",  # a site built with hugo-blyg (listed), not a project
   "akashtattva/blyg",  # the exported tree of a vanilla Blygger Studio (listing rule, session 57)
   "vgururao/newnature",
@@ -252,7 +253,7 @@ submitted = "angadhn, blygger-org#6 (2026-11-26 UTC)"
 [[project]]
 repo = "kvistgaard/blygoth"
 category = "client"
-generator = "blygoth/0.1.0"
+generator = "blygoth/0.2.0"
 live = "https://velitchkov.eu/blyg/"
 summary = "Ivo Velitchkov's serverless client: notes and threads written as Markdown files on GitHub are published as a static blyg on GitHub Pages, with following, mention discovery, JSON-LD descriptions and copies to Bluesky and Mastodon. Publishes protocol 0.4; an Android and desktop app is in development."
 submitted = "kvistgaard, blygger-org#9 (2026-12-26 UTC)"
@@ -415,3 +416,24 @@ name = "Blygs Explorer"
 category = "reader"
 summary = "A read-only explorer of the thicket at blygs.com: verifies each quote, pin, fork, stub and mention edge and serves the graph as pages, a JSON API and an MCP server."
 submitted = "found by sync_ecosystem.py search; added session 92 (2026-11-27)"
+
+[[project]]
+repo = "natestheman002/writing-workbench-blygger"
+name = "writing-workbench-blygger"
+author = "Nathan Grouns"
+category = "client"
+generator = "writing-workbench-blygger/0.5.0"
+generator_aliases = ["essay-workbench-blyg/0.1.0", "writing-workbench-blygger/0.1.0"]
+live = "https://natestheman002.github.io/"
+summary = "A plain-text Git writing workbench with a zero-dependency Python static generator for 0.4 (Level 2) on GitHub Pages: versioned snapshots, backlinks, hoppers, Webmention widgets."
+submitted = "Nathan Grouns, blygger-org#10 (2026-12-31); listed session 111 (2027-01-01) once its ids met §5.1"
+
+[[project]]
+repo = "therealadam/jarrett"
+name = "jarrett + blyg-bridge"
+author = "Adam Keys"
+category = "bespoke"
+generator = "jarrett-blyg-bridge/0.1.0"
+live = "https://blyg.therealadam.com/"
+summary = "A micro.blog theme that exports every post as source.json and adds the rel=blyg link; a private bridge keeps ids and versions and publishes the blyg on Cloudflare Pages hourly."
+submitted = "census 2027-01-01 (sync_ecosystem.py search); the bridge (therealadam/blyg-bridge) is private; 1,411 items, ids conform to §5.1"
